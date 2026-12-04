@@ -20,7 +20,7 @@ format:
 | What | When | Points |
 |---|---|---|
 | [External participation](../assignments/external-participation.qmd) | Dec. 4 (today), 11:59 PM ET | 4% |
-| CIOS course survey | Closes TBD | &ndash; |
+| CIOS course survey | Closes Dec. 20 | &ndash; |
 | Georgia Tech Physics PhD and BS/MS deadline | Dec. 15 | &ndash; |
 :::
 
@@ -32,27 +32,7 @@ This is our last class. Thank you for a great semester.
 
 ---
 
-## Keep what you've built alive
-
-::: {.nonincremental style="font-size: 0.9em;"}
-- **Update your resume or CV every semester.** Keep a master list and trim it for each application.
-- **Save your research proposal.** It is the start of your next fellowship application.
-- **Applying to graduate school?** Most deadlines fall between Dec. 1 and Jan. 15.
-- **Need a letter from me?** Ask at least 4 weeks ahead and send your materials.
-- **Stay in touch** on LinkedIn.
-:::
-
-::: {.highlight-box}
-Turn to a neighbor: which of these will you use first, and when?
-:::
-
-::: notes
-Give 2&ndash;3 minutes for the pair discussion, then take a few answers from the room.
-:::
-
----
-
-## At least your taste in video games is excellent
+## At least your taste in video games is good
 
 :::: {.columns}
 ::: {.column width="45%"}
@@ -62,13 +42,29 @@ Give 2&ndash;3 minutes for the pair discussion, then take a few answers from the
 ![](figs/fluff/silksong-closeup.jpg){fig-align="center" height="400" fig-alt="Close-up of the laptop screen showing Hollow Knight: Silksong."}
 
 ::: {.cite-note}
-Exhibit A: *Hollow Knight: Silksong*, played during "Your CV for graduate school" (Lecture 9).
+Exhibit A: *Hollow Knight: Silksong*
 :::
 :::
 ::::
 
 ::: notes
 Keep it light: no names, and the student cannot be identified from the photos.
+:::
+
+---
+
+## Keep what you've built alive
+
+::: {.nonincremental style="font-size: 0.9em;"}
+- **Update your resume or CV every semester.** Keep a master list of everything you have done, and trim/revise it for each application.
+- **Save your research proposal.** Whether this one or the next, old proposal documents are 'fuel' for future submissions.
+- **Applying to graduate school?** Most deadlines fall between Dec. 1 and Jan. 15. Keep track of each program.
+- **Need an emergency letter from me?** Ask me and then send your materials.
+- **Stay in touch.** Connect with me and each other on LinkedIn.
+:::
+
+::: {.highlight-box}
+This is a life-long social skill, keep improving.
 :::
 
 ---
@@ -82,11 +78,8 @@ Keep it light: no names, and the student cannot be identified from the photos.
 - **Specific comments help most.** Which lectures, assignments, and guest speakers helped you? What should I cut, add, or change?
 - **Scan the code** or use the link in your Georgia Tech email.
 :::
+:::
 
-::: {.highlight-box}
-Your comments shape next year's PHYS 4604. I read every one.
-:::
-:::
 ::: {.column width="42%"}
 ![](figs/cios-qr.png){fig-align="center" width="85%" fig-alt="QR code linking to the PHYS 4604 CIOS survey on SmartEvals."}
 
