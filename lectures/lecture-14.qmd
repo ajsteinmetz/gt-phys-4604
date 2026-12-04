@@ -32,32 +32,15 @@ This is our last class. Thank you for a great semester.
 
 ---
 
-## What you built, and what to do with it
+## Keep what you've built alive
 
-:::: {.columns style="font-size: 0.8em;"}
-::: {.column width="40%"}
-### You wrote
-
-::: {.nonincremental}
-- A [resume](../assignments/resume.qmd)
-- An [online professional presence](../assignments/online-profile.qmd)
-- A [research proposal](../assignments/research-proposal.qmd)
-- A [personal statement or cover letter](../assignments/personal-statement.qmd)
-- An [external participation](../assignments/external-participation.qmd) record
-:::
-:::
-::: {.column width="60%"}
-### Keep them alive
-
-::: {.nonincremental}
+::: {.nonincremental style="font-size: 0.9em;"}
 - **Update your resume or CV every semester.** Keep a master list and trim it for each application.
 - **Save your research proposal.** It is the start of your next fellowship application.
 - **Applying to graduate school?** Most deadlines fall between Dec. 1 and Jan. 15.
 - **Need a letter from me?** Ask at least 4 weeks ahead and send your materials.
 - **Stay in touch** on LinkedIn.
 :::
-:::
-::::
 
 ::: {.highlight-box}
 Turn to a neighbor: which of these will you use first, and when?
