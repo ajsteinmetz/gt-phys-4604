@@ -1,0 +1,120 @@
+---
+title: "Course Wrap-Up and Reflection"
+subtitle: "PHYS 4604 &middot; Lecture 14"
+author: "Andrew J. Steinmetz"
+date: "December 4, 2026"
+format:
+  revealjs:
+    theme: [default, gatech-revealjs.css]
+    slide-number: c/t
+    transition: none
+    footer: "PHYS 4604 &middot; Fall 2026 &middot; Georgia Institute of Technology"
+    width: 1200
+    height: 750
+    auto-stretch: false
+---
+
+## Upcoming
+
+::: {style="font-size: 0.9em;"}
+| What | When | Points |
+|---|---|---|
+| [External participation](../assignments/external-participation.qmd) | Dec. 4 (today), 11:59 PM ET | 4% |
+| CIOS course survey | Closes TBD | &ndash; |
+| Georgia Tech Physics PhD and BS/MS deadline | Dec. 15 | &ndash; |
+:::
+
+<!-- TODO: add the Fall 2026 CIOS closing date once the Registrar/CIOS email announces it. -->
+
+::: {.highlight-box}
+This is our last class. Thank you for a great semester.
+:::
+
+---
+
+## What you built, and what to do with it
+
+:::: {.columns style="font-size: 0.8em;"}
+::: {.column width="40%"}
+### You wrote
+
+::: {.nonincremental}
+- A [resume](../assignments/resume.qmd)
+- An [online professional presence](../assignments/online-profile.qmd)
+- A [research proposal](../assignments/research-proposal.qmd)
+- A [personal statement or cover letter](../assignments/personal-statement.qmd)
+- An [external participation](../assignments/external-participation.qmd) record
+:::
+:::
+::: {.column width="60%"}
+### Keep them alive
+
+::: {.nonincremental}
+- **Update your resume or CV every semester.** Keep a master list and trim it for each application.
+- **Save your research proposal.** It is the start of your next fellowship application.
+- **Applying to graduate school?** Most deadlines fall between Dec. 1 and Jan. 15.
+- **Need a letter from me?** Ask at least 4 weeks ahead and send your materials.
+- **Stay in touch** on LinkedIn.
+:::
+:::
+::::
+
+::: {.highlight-box}
+Turn to a neighbor: which of these will you use first, and when?
+:::
+
+::: notes
+Give 2&ndash;3 minutes for the pair discussion, then take a few answers from the room.
+:::
+
+---
+
+## At least your taste in video games is excellent
+
+:::: {.columns}
+::: {.column width="45%"}
+![](figs/fluff/silksong-wide.jpg){fig-align="center" height="480" fig-alt="A lecture hall photo: the instructor presents the slide 'Your CV for graduate school' while, circled in red in the foreground, a student plays Hollow Knight: Silksong on a laptop."}
+:::
+::: {.column width="55%"}
+![](figs/fluff/silksong-closeup.jpg){fig-align="center" height="400" fig-alt="Close-up of the laptop screen showing Hollow Knight: Silksong."}
+
+::: {.cite-note}
+Exhibit A: *Hollow Knight: Silksong*, played during "Your CV for graduate school" (Lecture 9).
+:::
+:::
+::::
+
+::: notes
+Keep it light: no names, and the student cannot be identified from the photos.
+:::
+
+---
+
+## Tell me what worked: the CIOS survey
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {.nonincremental style="font-size: 0.9em;"}
+- **Anonymous.** I see results only after final grades are posted.
+- **Specific comments help most.** Which lectures, assignments, and guest speakers helped you? What should I cut, add, or change?
+- **Scan the code** or use the link in your Georgia Tech email.
+:::
+
+::: {.highlight-box}
+Your comments shape next year's PHYS 4604. I read every one.
+:::
+:::
+::: {.column width="42%"}
+![](figs/cios-qr.png){fig-align="center" width="85%" fig-alt="QR code linking to the PHYS 4604 CIOS survey on SmartEvals."}
+
+::: {.cite-note style="text-align: center;"}
+[Open the PHYS 4604 survey](https://SmartEvals.com/qr.aspx?0.305722.0.0.60608115.11755414.F0692.411&sr=1)
+:::
+:::
+::::
+
+::: notes
+Give students 5&ndash;10 minutes of class time to complete it now, and leave this slide up while they do.
+
+Re-check before class: CIOS closing date, and that results are released to instructors only after final grades.
+:::

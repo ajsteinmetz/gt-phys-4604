@@ -20,3 +20,4 @@ subtitle: "PHYS 4604: Professional Development"
 | 11 | Nov. 6 | &ndash; | &ndash; |
 | 12 | Nov. 13 | Industry Cover Letters & Interviews | [Open slides](lecture-12.qmd){target="_blank"} |
 | 13 | Nov. 20 | Interview Practice & Cover Letter Workshop | [Open slides](lecture-13.qmd){target="_blank"} |
+| 14 | Dec. 4 | Course Wrap-Up and Reflection | [Open slides](lecture-14.qmd){target="_blank"} |
