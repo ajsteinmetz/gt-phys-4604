@@ -24,8 +24,6 @@ format:
 | Georgia Tech Physics PhD and BS/MS deadline | Dec. 15 | &ndash; |
 :::
 
-<!-- TODO: add the Fall 2026 CIOS closing date once the Registrar/CIOS email announces it. -->
-
 ::: {.highlight-box}
 This is our last class. Thank you for a great semester.
 :::
